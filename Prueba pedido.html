@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+     <!-- Fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link href="ProyectoWebApp/static/ProyectoWebApp/css/normalize.css" rel="stylesheet">
+    <link href="ProyectoWebApp/static/ProyectoWebApp/css/gestion final.css" rel="stylesheet">
+
+
+    <script src="Pedidos.js" type="module"></script>
+
+</head>
+
+<body>
+
+    <h1 class="site-heading text-center text-white d-none d-lg-block">
+        <span class="site-heading-lower">Tejidos de lana</span>
+    </h1>
+
+   <div style="text-align: right; margin-right: 100px">
+
+        <label style="color:yellow; font-size: 30px; height:40px; " id="nombre1" type="text">clientelogueado.nombre</label><a href="#" style="color: yellow;">&nbsp;&nbsp;Te deseamos que disfrutes de la compra !!</a href="#">
+        <a href="index.html" style="color: white;" id="cerrarsesion;">Cerrar sesión</a>
+        <!--<a href="Prueba login.html" id="login" style="color: red;">Login</a> &nbsp; &nbsp; <a href="Prueba Registrarse.html" id="registrarse" style="color: yellow;" >Registrate</a>-->
+    </div>
+
+ <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark py-lg-2" id="mainNav">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item   px-lg-5">
+            <a id="btninicio" class="nav-link text-uppercase text-expanded" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item  px-lg-5">
+            <a id="btnmodelo" class="nav-link text-uppercase text-expanded" href="Prueba Modelos.html">Modelos</a>
+          </li>
+          <li class="nav-item active  px-lg-5">
+            <a id="btntienda" class="nav-link text-uppercase text-expanded" href="Prueba Tienda.html">Tienda</a>
+          </li>
+          <li class="nav-item  px-lg-5">
+            <a id="btncontacto" class="nav-link text-uppercase text-expanded" href="Prueba Contacto.html">Contacto</a>
+          </li>
+          <li class="nav-item px-lg-5">
+            <a id="btnblog" class="nav-link text-uppercase text-expanded" href="Prueba Blog.html">Blog</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- Acá entra el contenido cambiante-->
+  <!-- Heading -->
+
+<div id="carro" class="container">
+
+    <table id="tablacarropedido" style = "color: white; display: block;">
+
+    <thead id="carropedido" style="width: 570px; border: solid white 2px;">
+        <tr>
+            <th colspan="6" class="text-center lineborder" >Nº&nbsp;&nbsp;del&nbsp;&nbsp;pedido: <input id="numero" type="number" name="numero" placeholder="Ingresar Nº del pedido"  required autofocus/></th>
+
+        </tr>
+        <tr>
+            <th colspan="6" class="text-center lineborder" style="margin-left: 50px">Cliente usuario: <label style="color:black; height:40px; border:black 2px solid; background-color:#7EF8B7;" id="nombre" type="text">clienteregistrado.nombre</label></th>
+        </tr>
+        <tr>
+            <th colspan="6" class="text-center lineborder" >Email cliente: <label style="color:black; height:40px; margin-left: 50px; border:black 2px solid; background-color:#7EF8B7;" id="email" type="text">clienteregistrado.email</label></th>
+        </tr>
+        <tr id="cabezatabla">
+            <th class="linea">Imagen</th>
+            <th class="linea">&nbsp;&nbsp;Prenda&nbsp;&nbsp;</th>
+            <th class="linea">Precio</th>
+            <th class="linea">Cantidad</th>
+        </tr>
+    </thead>
+    <tbody id="tbodypedido">
+
+
+    <tfoot id="lineafinalizar">
+
+        <br><br><br><br>
+        <tr>
+            <td id="botonfinalizar" colspan="6" style="text-align:center">
+                <a id="comprar"  class="btn btn-success" href="#">Finalizar compra</a>
+            </td>
+        </tr>
+
+    </tfoot>
+
+    </tbody>
+ </table>
+</div>
+</div>
+
+    <!-- Footer -->
+    <br><br>
+    <footer id="footer" class="footer text-faded text-center py-5">
+      <div id="footercontainerpedido">
+        <p class="m-0">
+	        <a href="#" class="link">
+	          <span class="fa-stack fa-lg">
+	            <i class="fa fa-circle fa-stack-2x"></i>
+	            <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+	          </span>
+	        </a>
+	        <a href="#" class="link">
+	          <span class="fa-stack fa-lg">
+	            <i class="fa fa-circle fa-stack-2x"></i>
+	            <i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+	          </span>
+	        </a>
+	        <a href="#" class="link">
+	          <span class="fa-stack fa-lg">
+	            <i class="fa fa-circle fa-stack-2x"></i>
+	            <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+	          </span>
+	        </a>
+	    </p>
+        <p class="m-0 mbt">
+        	<a href="Sample.html" class="link">Política de privacidad</a> ·
+        	<a href="Sample.html" class="link">Aviso legal</a> ·
+        	<a href="Sample.html" class="link">Cookies</a>
+		</p>
+        <p class="m-0 mbt1">&copy; Tejidos de lana 2023</p>
+      </div>
+	</footer>
+
+    <!-- Bootstrap -->
+    <script src='ProyectoWebApp/static/ProyectoWebApp/vendor/jquery/jquery.min.js'></script>
+    <script src='ProyectoWebApp/static/ProyectoWebApp/vendor/bootstrap/js/bootstrap.bundle.min.js'></script>
+</body>
+
+
+</html>

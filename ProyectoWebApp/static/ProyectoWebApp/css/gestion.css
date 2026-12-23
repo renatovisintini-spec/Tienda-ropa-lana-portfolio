@@ -1,0 +1,4397 @@
+
+* {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+   }
+
+#carro.container{
+   height:calc(100vh - 300px -100px);
+      }
+
+#container{
+   border: solid 2px blue;
+   border-radius: 10px;
+   margin-left: 500px;
+   margin-top: 100px;
+   margin-bottom: 100px;
+   width: 900px;
+   height: 350px;
+   background: #BFEFFA;
+   }
+
+#containercont{
+   border: solid 2px blue;
+   border-radius: 10px;
+   margin-left: 330px;
+   margin-top: 70px;
+   margin-bottom: 70px;
+   width: 900px;
+   height: 750px;
+   background: #BFEFFA;
+   }
+
+#containerreg{
+   border: solid 2px blue;
+   border-radius: 10px;
+   margin-left: 400px;
+   margin-top: 100px;
+   margin-bottom: 100px;
+   width: 900px;
+   height: 500px;
+   background: #BFEFFA;
+   }
+
+#containerlog{
+   border: solid 2px blue;
+   border-radius: 10px;
+   margin-left: 400px;
+   margin-top: 100px;
+   margin-bottom: 100px;
+   width: 900px;
+   height: 500px;
+   background: #BFEFFA;
+   }
+
+/* 760 - Registrarse html - Login html---------------------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+   #containerreg{
+      margin-left: 4.5%;
+      }
+   #containerlog{
+      margin-left: 4.5%;
+      }
+   #containercont{
+      margin-left: 4.5%;
+      }
+   }
+/* 1011 - Registrarse html - Login html---------------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   #containerreg{
+      margin-left: 6%;
+      }
+   #containerlog{
+      margin-left: 6%;
+      }
+   #containercont{
+      margin-left: 10%;
+      }
+   }
+
+/* 1261 - Registrarse html - Login html---------------------------------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px)  {
+   #containerreg{
+      margin-left: 15%;
+      }
+   #containerlog{
+      margin-left: 15%;
+      }
+   #containercont{
+      margin-left: 16%;
+      }
+   }
+
+/* 1441 - Registrarse html - Login html---------------------------------------------------*/
+@media screen and (min-width: 1441px){
+   #containerreg{
+      margin-left: 18.5%;
+      }
+   #containerlog{
+      margin-left: 18.5%;
+      }
+   #containercont{
+      margin-left: 20.5%;
+      }
+   }
+/*------------------------------------------------------------------*/
+
+#pass-icon{
+   margin-top: 10px;
+   margin-left: -40px;
+   width: 40px;
+   height: 20px
+   }
+
+#repass-icon{
+   margin-top: 10px;
+   margin-left: -40px;
+   width: 40px;
+   height: 20px
+   }
+
+h3 {
+   color: white;
+   margin-top: 60px;
+   }
+
+#tablacarro{
+   border: solid white 2px;
+   border-collapse: collapse;
+   position: relative;
+   z-index: 4;
+   }
+
+#formulario{
+   margin-top: 80px;
+   margin-left: 30px;
+   height: 500px;
+   }
+
+#formulariolog{
+   margin-top: 80px;
+   margin-left: 30px;
+   height: 500px;
+   }
+
+#formularioreg{
+   margin-top: 80px;
+   margin-left: 30px;
+   height: 600px;
+   }
+
+#lista{
+   width: 1200px;
+   height: 1270px;
+   margin-top: -158px;
+   border: none;
+   }
+
+#foto:hover{
+   transform: scale(3.0);
+   z-index: 1;
+   position: relative;
+   left: 200px;
+   }
+
+#fototarjeta:hover{
+   transform: scale(3.0);
+   z-index: 1;
+   position: relative;
+   right: 200px;
+   }
+
+#nombre {
+   font-size: 20px;
+   width: 550px;
+   height: 30px;
+   margin-left: 30px;
+   }
+
+#nombre1 {
+   font-size: 22px;
+   height: 35px;
+   position: relative;
+   left: -2%;
+   }
+
+#email {
+   font-size: 20px;
+   width: 550px;
+   height: 30px;
+   margin-left: 115px;
+   }
+
+#password {
+   font-size: 20px;
+   width: 555px;
+   height: 30px;
+   margin-left: 65px;
+   }
+
+#repassword {
+   font-size: 20px;
+   width: 555px;
+   height: 30px;
+   margin-left: 65px;
+   }
+
+#asunto {
+   font-size: 20px;
+   width: 600px;
+   height: 50px;
+   margin-left: 100px;
+   }
+
+#mensaje {
+   font-size: 20px;
+   width: 600px;
+   height: 230px;
+   margin-left: 90px;
+   }
+
+#botones .boton{
+   margin-left: 350px;
+   width: 150px;
+   height:40px;
+   font-size: 20px;
+   }
+
+#botones .btn{
+   margin-left: 350px;
+   width: 150px;
+   height:40px;
+   font-size: 20px;
+   }
+
+#cerrarsesion {
+   display: none;
+   }
+
+html{
+   overflow: auto;
+   }
+body {
+   width: 100%;
+   min-height: 100vh;
+   min-width: 100vw;
+   margin: 0;
+   font-family: 'Verdana';
+   background: linear-gradient(rgba(47, 23, 15, 0.1), rgba(47, 23, 15, 0.1)), url("../img/Lana 1.jpg");
+   background-attachment: fixed;
+   background-position: center;
+   background-size: cover;
+   overflow: auto;
+   }
+
+h1, h2, h3, h4, h5, h6 {
+   font-family: 'Comic Sans MS", Times, serif;
+   }
+
+.prueba h1{ font-size:24px;
+   color: white;
+   }
+/* 760 - Registrarse y Login - Contacto-----------------------------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+    #formulario{
+       margin-top: 80px;
+      margin-left: 30px;
+      height: 500px;
+   }
+   #loginacceder {
+      margin-left: -300%;
+      margin-top: 100px;
+      }
+   #notienescuenta {
+      margin-left: -300%;
+      }
+   #mensaje{
+      position: relative;
+      top: 100px;
+      }
+   }
+/* 1011 - Registrarse y Login - Contacto-------------------------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   #formulariolog{
+      margin-top: 80px;
+      margin-left: 30px;
+      height: 500px;
+      }
+   #formulario{
+      margin-top: 80px;
+      margin-left: 40px;
+      height: 500px;
+      }
+   #loginacceder {
+      margin-left: -790%;
+      margin-top: 20px;
+      font-size: 28px;
+      }
+   #notienescuenta {
+      margin-left: -380%;
+      margin-top: -10px;
+      font-size: 28px;
+      }
+   #mensaje{
+      position: relative;
+      top: 100px;
+      }
+   }
+/* 1261 - Registrarse y Login  - Contacto--------------------------------------------------------------*/
+@media screen and (min-width: 1261px) {
+   #loginacceder {
+      margin-left: -790%;
+      margin-top: 20px;
+      font-size: 28px;
+      }
+   #notienescuenta {
+      margin-left: -380%;
+      margin-top: -10px;
+      font-size: 28px;
+      }
+   #mensaje{
+      position: relative;
+      top: 100px;
+      }
+   }
+/*------------------------------------------------------------------------*/
+.text-faded {
+   color: rgba(255, 255, 255,1);
+   }
+
+.site-heading {
+   margin-top: 5rem;
+   margin-bottom: 7rem;
+   text-transform: uppercase;
+   line-height: 1;
+   font-family: 'Comic Sans MS", Times, serif;
+   }
+/* 760 - Título: tejido de lana-----------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+   .site-heading {
+      margin: 0px 114px 22px 38px;
+      padding-top: 70px;
+      padding-left: 100px;
+      }
+   }
+/* 1011 - Título: tejido de lana-----------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   .site-heading {
+      margin: 0px 114px 22px 38px;
+      padding-top: 70px;
+      padding-left: 100px;
+      }
+   }
+
+/* 1261 - Título: tejido de lana-----------------------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px)  {
+   .site-heading {
+      margin: 0px 50px 22px 98px;
+      padding-top: 70px;
+      padding-left: 100px;
+      }
+   }
+
+/* 1441 - Título: tejido de lana-----------------------------------------*/
+@media screen and (min-width: 1441px){
+   .site-heading {
+      margin: 0px 50px 22px 98px;
+      padding-top: 70px;
+      padding-left: 200px;
+      }
+   }
+/*------------------------------------------------------------------------*/
+
+.site-heading .site-heading-upper {
+   display: block;
+   font-size: 70px;
+   font-weight: 800;
+   text-align: center;
+   }
+
+.site-heading .site-heading-lower {
+   font-size: 5rem;
+   font-weight: 100;
+   line-height: 4rem;
+   }
+
+#sesion {
+   text-align: right;
+   margin-right: 100px;
+   }
+
+/* 760 - Titulo página: tejidos de lana---------------------------------*/
+@media screen and (min-width: 760px)  and (max-width: 1010px){
+   .site-heading .site-heading-lower {
+      font-size: 4rem;
+      font-weight: 100;
+      line-height: 3rem;
+      color: #e6e90c;
+      font-family: "Poetsen One", sans-serif;
+      margin: 3% 15% 3% 15%;
+   }
+   #sesion {
+      margin-top: 1%;
+      margin-bottom: 1%;
+      margin-right: 3%;
+      font-size: 50px;
+   }
+}
+/* 1011 - Titulo página: tejidos de lana---------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   .site-heading .site-heading-lower {
+      font-size: 4rem;
+      font-weight: 100;
+      line-height: 3rem;
+      color: #e6e90c;
+      font-family: "Poetsen One", sans-serif;
+      margin: 3% 15% 3% 15%;
+      }
+   #sesion {
+      margin-top: 1%;
+      margin-bottom: 1%;
+      margin-right: 3%;
+      font-size: 30px;
+      }
+   }
+
+/* 1261 - Titulo página: tejidos de lana---------------------------------*/
+@media screen and (min-width: 1261px){
+   .site-heading .site-heading-lower {
+      font-size: 4rem;
+      font-weight: 100;
+      line-height: 3rem;
+      color: #e6e90c;
+      font-family: "Poetsen One", sans-serif;
+      margin: 3% 15% 3% 15%;
+      }
+   #sesion {
+      margin-top: 1%;
+      margin-bottom: 1%;
+      margin-right: 3%;
+      font-size: 30px;
+      }
+   }
+
+/* 1441 - Titulo página: tejidos de lana---------------------------------*/
+/*-----------------------------------------------------------------*/
+
+.page-section {
+   margin-top: 5rem;
+   margin-bottom: 5rem;
+   }
+
+.page-section .intro-img{ float:left;
+   width: 660px;
+   height: 465px;
+   border: 0.25rem solid rgba(51, 153, 255, 0.85);
+   border-radius: 0.5rem;
+   padding: 5px;
+   position: relative;
+   top: -6px;
+   }
+
+.page-section .container .row .cta-inner{
+   margin-left: -100px;
+   }
+
+.section-heading {
+   text-transform: uppercase;
+   width: 403px;
+   height: 68px;
+   }
+
+.section-heading .section-heading-upper {
+   display: block;
+   font-family: 'Lora';
+   font-weight: 300;
+   padding-bottom:.5rem;
+   font-size: 1rem;
+   text-transform: none;
+   margin-top:.5rem;
+   }
+
+.section-heading .section-heading-lower {
+   font-family: 'Lora';
+   display: block;
+   font-size: 4rem;
+   font-weight: 100;
+   }
+.bg-faded {
+   background-color: rgba(255, 255, 255, 0.85);
+   }
+
+#mainNav {
+   background-color: rgba(0, 0, 255,1);
+   font-family: 'Lucida Sans';
+   font-size: 30px;
+   border: 2px solid black;
+   margin-right: 5px;
+   padding-right: 100px;
+   }
+
+#mainNav .navbar-brand {
+   color: #ffffff;
+   }
+
+#mainNav .navbar-nav .nav-item .nav-link {
+   color: rgba(255, 255, 255, 0.7);
+   font-weight: 900;
+   }
+
+#mainNav .navbar-nav .nav-item.active .nav-link {
+   color: #ffffff;
+   text-decoration: underline;
+   }
+
+#mainNav .navbar-nav .nav-item .nav-link:hover {
+   color: rgba(255, 255, 255, 0.4);
+   text-decoration: underline;
+   }
+
+ #mainNav .navbar-nav .nav-item.active .nav-link:hover {
+   color: #ffffff;
+   text-decoration: underline;
+   }
+
+/* 760 - Navbar-----------------------------------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px){
+   div.container{
+      width: 100%;
+      height:100%;
+      }
+   #navbarResponsive {
+      margin: 7%;
+      width: 100%;
+      }
+   .navbar-nav{
+      margin-left: 5%;
+      margin-top: -10%;
+      margin-bottom: -5%;
+      }
+   .nav-item{
+      font-size: 39px;
+      padding: 2%;
+      display: inline;
+      position: relative;
+      z-index: 1;
+      }
+   }
+/* 1011 - Navbar-----------------------------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   div.container{
+      width: 100%;
+      height:100%;
+   }
+   #navbarResponsive {
+      margin: 7%;
+      width: 100%;
+   }
+   .navbar-nav{
+      margin-left: 5%;
+      margin-top: -10%;
+      margin-bottom: -5%;
+   }
+   .nav-item{
+      font-size: 39px;
+      padding: 2%;
+      display: inline;
+      position: relative;
+      z-index: 1;
+   }
+}
+/* 1261 - Navbar-----------------------------------------------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px) {
+   div.container{
+      width: 100%;
+      height:100%;
+   }
+   #navbarResponsive {
+      margin: 7%;
+      width: 100%;
+   }
+   .navbar-nav{
+      margin-left: 5%;
+      margin-top: -10%;
+      margin-bottom: -5%;
+   }
+   .nav-item{
+      font-size: 50px;
+      padding: 2%;
+      display: inline;
+      position: relative;
+      z-index: 1;
+   }
+}
+
+/* 1441 - Navbar-----------------------------------------------------------------*/
+@media screen and (min-width: 1441px) {
+   div.container{
+      width: 100%;
+      height:100%;
+   }
+   #navbarResponsive {
+      margin: 7%;
+      width: 100%;
+   }
+   .navbar-nav{
+      margin-left: 5%;
+      margin-top: -7%;
+      margin-bottom: -5%;
+   }
+   .nav-item{
+      font-size: 50px;
+      padding: 2%;
+      display: inline;
+      position: relative;
+      z-index: 1;
+   }
+}
+/*-----------------------------------------------------------------*/
+/* 760 Index - Título: PCh Tejidos de lana ------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+   #section1 {
+      width: 100%;
+      height: 200%;
+      position: relative;
+      top: 50px;
+      }
+   #section2 {
+      position: relative;
+      top: 50px;
+      }
+   #section3 {
+      position: relative;
+      top: 99px;
+      }
+   #section4 {
+      position: relative;
+      top: 150px;
+      }
+   .container-section{
+      height: 190%;
+      margin: 0;
+      }
+   #img1{
+       width: 40%;
+       height: 400px;
+       position: relative;
+       left: 57%;
+       top: 10px;
+       }
+   #img2{
+      width: 40%;
+      height: 400px;
+      position: relative;
+      left: 16.5%;
+      top: 90px;
+      }
+   #img3{
+      width: 40%;
+      height: 400px;
+      position: relative;
+      left: 57%;
+      top: 95px;
+      }
+   #img4{
+      width: 40%;
+      height: 400px;
+      position: relative;
+      left: 16.5%;
+      top: 120px;
+      }
+   #tex1{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex2{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex3{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 95px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+   }
+   #tex4{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 120px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   .section-heading .section-heading-upper{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 350px;
+      left: 30px;
+      }
+   .section-heading .section-heading-lower{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 390px;
+      left: 30px;
+      }
+   .mb-2{
+      white-space: pre;
+      line-break: anywhere;
+      line-height: 30px;
+      font-size: 20px;
+      margin-top: 5px;
+      position: relative;
+      bottom: 120px;
+      top: 190px;
+      left: 20px;
+      width: 450px;
+      height: 100px;
+      text-indent: -19em;
+      border: solid 2px black;
+     }
+   #span0section1{
+      margin-left: 5%;
+      }
+   #span1section1{
+      margin-left: -107%;
+      }
+   #span2section1{
+      margin-left: -107%;
+      }
+   #span0section2{
+      margin-left: -85%;
+      }
+   #span1section2{
+      margin-left: -196%;
+      }
+   #span2section2{
+      margin-left: -196%;
+      }
+   #span0section3{
+      margin-left: 5%;
+      }
+   #span1section3{
+      margin-left: -107%;
+      }
+   #span2section3{
+      margin-left: -107%;
+      }
+   #span0section4{
+      margin-left: -85%;
+      }
+   #span1section4{
+      margin-left: -196%;
+      }
+   #span2section4{
+      margin-left: -196%;
+      }
+   }
+
+/* 1011 Index - Título: PCh Tejidos de lana ------------------------------*/
+* 1011 Index - Título: PCh Tejidos de lana ------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px)  {
+   #section1 {
+      width: 100%;
+      height: 600px;
+      position: relative;
+      left: 5%;
+      top: 50px;
+      }
+   #section2 {
+      margin: 0;
+      position: relative;
+      left: 5%;
+      top: -150px;
+      }
+   #section3 {
+      position: relative;
+      left: 5%;
+      top: 99px;
+      }
+   #section4 {
+      position: relative;
+      left: 5%;
+      top: 150px;
+      }
+   .container-section{
+      height: 190%;
+      margin: 0;
+      }
+   #img1{
+       width: 30%;
+       height: 400px;
+       position: relative;
+       left: 57%;
+       top: 10px;
+       }
+   #img2{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 57%;
+      top: 90px;
+      }
+   #img3{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 25%;
+      top: -110px;
+   }
+   #img4{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: -5%;
+      top: -110px;
+      }
+   #tex1{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex2{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex3{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -110px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+   }
+   #tex4{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #span0section1{
+      margin-left: 7%;
+      }
+   #span1section1{
+      margin-left: -106%;
+      }
+   #span2section1{
+      margin-left: -106%;
+      }
+   #span0section2{
+      margin-left: 7%;
+      }
+   #span1section2{
+      margin-left: -106%;
+      }
+   #span2section2{
+      margin-left: -106%;
+      }
+   #span0section3{
+      margin-left: -78%;
+      }
+   #span1section3{
+      margin-left: -192%;
+      }
+   #span2section3{
+      margin-left: -192%;
+      }
+   #span0section4{
+      margin-left: -165%;
+      }
+   #span1section4{
+      margin-left: -277%;
+      }
+   #span2section4{
+      margin-left: -277%;
+      }
+   .section-heading .section-heading-upper{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 350px;
+      left: 30px;
+      }
+   .section-heading .section-heading-lower{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 390px;
+      left: 30px;
+      }
+   .mb-2{
+      white-space: pre;
+      line-break: anywhere;
+      line-height: 30px;
+      font-size: 20px;
+      margin-top: 5px;
+      position: relative;
+      bottom: 120px;
+      top: 190px;
+      left: 20px;
+      width: 450px;
+      height: 100px;
+      text-indent: -19em;
+      border: solid 2px black;
+     }
+   }
+/* 1261 Index - Título: PCh Tejidos de lana ------------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px)  {
+   #section1 {
+      width: 100%;
+      height: 600px;
+      position: relative;
+      left: 5%;
+      top: 50px;
+      }
+   #section2 {
+      margin: 0;
+      position: relative;
+      left: 5%;
+      top: -150px;
+      }
+   #section3 {
+      position: relative;
+      left: 5%;
+      top: 99px;
+      }
+   #section4 {
+      position: relative;
+      left: 5%;
+      top: 150px;
+      }
+   .container-section{
+      height: 190%;
+      margin: 0;
+      }
+   #img1{
+       width: 30%;
+       height: 400px;
+       position: relative;
+       left: 57%;
+       top: 10px;
+       }
+   #img2{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 57%;
+      top: 90px;
+      }
+   #img3{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 25%;
+      top: -110px;
+   }
+   #img4{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: -5%;
+      top: -110px;
+      }
+   #tex1{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex2{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex3{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -110px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+   }
+   #tex4{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #span0section1{
+      margin-left: 7%;
+      }
+   #span1section1{
+      margin-left: -106%;
+      }
+   #span2section1{
+      margin-left: -106%;
+      }
+   #span0section2{
+      margin-left: 7%;
+      }
+   #span1section2{
+      margin-left: -106%;
+      }
+   #span2section2{
+      margin-left: -106%;
+      }
+   #span0section3{
+      margin-left: -78%;
+      }
+   #span1section3{
+      margin-left: -192%;
+      }
+   #span2section3{
+      margin-left: -192%;
+      }
+   #span0section4{
+      margin-left: -165%;
+      }
+   #span1section4{
+      margin-left: -277%;
+      }
+   #span2section4{
+      margin-left: -277%;
+      }
+   .section-heading .section-heading-upper{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 350px;
+      left: 30px;
+      }
+   .section-heading .section-heading-lower{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 390px;
+      left: 30px;
+      }
+   .mb-2{
+      white-space: pre;
+      line-break: anywhere;
+      line-height: 30px;
+      font-size: 20px;
+      margin-top: 5px;
+      position: relative;
+      bottom: 120px;
+      top: 190px;
+      left: 20px;
+      width: 450px;
+      height: 100px;
+      text-indent: -19em;
+      border: solid 2px black;
+     }
+   }
+
+/* 1441 Index - Título: PCh Tejidos de lana ------------------------------*/
+@media screen and (min-width: 1441px) {
+   #section1 {
+      width: 100%;
+      height: 600px;
+      position: relative;
+      left: 5%;
+      top: 50px;
+      }
+   #section2 {
+      margin: 0;
+      position: relative;
+      left: 5%;
+      top: -150px;
+      }
+   #section3 {
+      position: relative;
+      left: 5%;
+      top: 99px;
+      }
+   #section4 {
+      position: relative;
+      left: 5%;
+      top: 150px;
+      }
+   .container-section{
+      height: 190%;
+      margin: 0;
+      }
+   #img1{
+       width: 30%;
+       height: 400px;
+       position: relative;
+       left: 57%;
+       top: 10px;
+       }
+   #img2{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 57%;
+      top: 90px;
+      }
+   #img3{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 25%;
+      top: -110px;
+   }
+   #img4{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: -5%;
+      top: -90px;
+      }
+   #tex1{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex2{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #tex3{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -110px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+   }
+   #tex4{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #span0section1{
+      margin-left: -3%;
+      }
+   #span1section1{
+      margin-left: -118%;
+      }
+   #span2section1{
+      margin-left: -118%;
+      }
+   #span0section2{
+      margin-left: -4%;
+      }
+   #span1section2{
+      margin-left: -119%;
+      }
+   #span2section2{
+      margin-left: -119%;
+      }
+   #span0section3{
+      margin-left: -107%;
+      }
+   #span1section3{
+      margin-left: -221%;
+      }
+   #span2section3{
+      margin-left: -221%;
+      }
+   #span0section4{
+      margin-left: -211%;
+      }
+   #span1section4{
+      margin-left: -324%;
+      }
+   #span2section4{
+      margin-left: -324%;
+      }
+   .section-heading .section-heading-upper{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 350px;
+      left: 30px;
+      }
+   .section-heading .section-heading-lower{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 390px;
+      left: 30px;
+      }
+   .mb-2{
+      white-space: pre;
+      line-break: anywhere;
+      line-height: 30px;
+      font-size: 20px;
+      margin-top: 5px;
+      position: relative;
+      bottom: 120px;
+      top: 190px;
+      left: 20px;
+      width: 450px;
+      height: 100px;
+      text-indent: -19em;
+      border: solid 2px black;
+     }
+   }
+ /* 760 - Modelos - Título: modelos y diseños -------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+   .intro-modelo .intro-img {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      left: -50px;
+      top: 50px;
+      }
+   .intro-modelo .intro-text {
+      width: 155%;
+      height: 270px;
+      margin-top: -100px;
+      background-color: white;
+      position: relative;
+      left: -470px;
+      top: 55px;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   .section-heading .section-heading-upper{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 350px;
+      left: 30px;
+      }
+   .section-heading .section-heading-lower{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 390px;
+      left: 30px;
+      }
+   .mb-2{
+      white-space: pre;
+      line-break: anywhere;
+      line-height: 30px;
+      font-size: 20px;
+      margin-top: 5px;
+      position: relative;
+      bottom: 120px;
+      top: 190px;
+      left: 20px;
+      width: 450px;
+      height: 100px;
+      text-indent: -19em;
+      border: solid 2px black;
+     }
+   #img1-modelo{
+      width: 40%;
+      height: 400px;
+      position: relative;
+      left: 3%;
+      top: 10px;
+       }
+   #img1:hover{
+      transform: scale(3.0);
+      z-index: 1;
+      position: relative;
+      left: 200px;
+      }
+   #tex1-modelo{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img2-modelo{
+      width: 40%;
+      height: 400px;
+      position: relative;
+      left: 16.5%;
+      top: 90px;
+      }
+   #tex2-modelo{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 4%;
+      top: 90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img3-modelo{
+      width: 40%;
+      height: 400px;
+      position: relative;
+      left: 3%;
+      top: 73px;
+   }
+   #tex3-modelo{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: 95px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+   }
+   #img4-modelo{
+      width: 40%;
+      height: 400px;
+      position: relative;
+      left: 16.5%;
+      top: 120px;
+      }
+   #tex4-modelo{
+      width: 50%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: 120px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #span0section1-modelo{
+      margin-left: 5%;
+      }
+   #span1section1-modelo{
+      margin-left: -107%;
+      }
+   #span2section1-modelo{
+      margin-left: -107%;
+      }
+   #span0section2-modelo{
+      margin-left: -85%;
+      }
+   #span1section2-modelo{
+      margin-left: -196%;
+      }
+   #span2section2-modelo{
+      margin-left: -196%;
+      }
+   #span0section3-modelo{
+      margin-left: 5%;
+      }
+   #span1section3-modelo{
+      margin-left: -107%;
+      }
+   #span2section3-modelo{
+      margin-left: -107%;
+      }
+   #span0section4-modelo{
+      margin-left: -85%;
+      }
+   #span1section4-modelo{
+      margin-left: -196%;
+      }
+   #span2section4-modelo{
+      margin-left: -196%;
+      }
+   }
+/* 1011 - Modelos - Título: modelos y diseños -------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   .intro-modelo .intro-img {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      left: -50px;
+      top: 50px;
+      }
+   .intro-modelo .intro-text {
+      width: 155%;
+      height: 270px;
+      margin-top: -100px;
+      background-color: white;
+      position: relative;
+      left: -470px;
+      top: 55px;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #img1-modelo{
+      width: 35%;
+      height: 400px;
+      position: relative;
+      left: 8%;
+      top: 10px;
+       }
+   #img1-modelo:hover{
+      transform: scale(3.0);
+      z-index: 2;
+      position: relative;
+      left: 200px;
+   }
+   #tex1-modelo{
+      width: 45%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img2-modelo{
+      width: 35%;
+      height: 400px;
+      position: relative;
+      top: -30px;
+      left: 56%;
+      }
+   #img2-modelo:hover{
+      transform: scale(3.0);
+      z-index: 2;
+      position: relative;
+      left: 200px;
+   }
+   #tex2-modelo{
+      width: 45%;
+      height: 400px;
+      position: relative;
+      left: 8%;
+      top: -30px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img3-modelo{
+      width: 35%;
+      height: 400px;
+      position: relative;
+      left: -28%;
+      top: -230px;
+   }
+   #img3-modelo:hover{
+      transform: scale(3.0);
+      z-index: 2;
+      position: relative;
+      left: 200px;
+   }
+   #tex3-modelo{
+      width: 45%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: -230px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+   }
+   #img4-modelo{
+      width: 35%;
+      height: 400px;
+      position: relative;
+      left: 56%;
+      top: -249px;
+      }
+   #img4-modelo:hover{
+      transform: scale(3.0);
+      z-index: 2;
+      position: relative;
+      left: 200px;
+   }
+   #tex4-modelo{
+      width: 45%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 8%;
+      top: -230px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #artesanal4-modelo.section-heading-upper{
+      position: relative;
+      top: -370px;
+      }
+   #artesanal4-modelo.section-heading-lower{
+      position: relative;
+      top: -420px;
+      }
+   .section-heading .section-heading-upper{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 350px;
+      left: 30px;
+      }
+   .section-heading .section-heading-lower{
+      font-size: 2.5rem;
+      position: relative;
+      bottom: 390px;
+      left: 30px;
+      }
+   .mb-2{
+      white-space: pre;
+      line-break: anywhere;
+      line-height: 30px;
+      font-size: 20px;
+      margin-top: 5px;
+      position: relative;
+      bottom: 120px;
+      top: 190px;
+      left: 18px;
+      width: 420px;
+      height: 100px;
+      text-indent: -19em;
+      border: solid 2px black;
+     }
+  #span0section1-modelo{
+      margin-left: 12%;
+      }
+   #span1section1-modelo{
+      margin-left: -106%;
+      }
+   #span2section1-modelo{
+      margin-left: -106%;
+      }
+   #span0section2-modelo{
+      margin-left: 15%;
+      }
+   #span1section2-modelo{
+      margin-left: -106%;
+      }
+   #span2section2-modelo{
+      margin-left: -106%;
+      }
+   #span0section3-modelo{
+      margin-left: -73%;
+      }
+   #span1section3-modelo{
+      margin-left: -194%;
+      }
+   #span2section3-modelo{
+      margin-left: -194%;
+      }
+   #span0section4-modelo{
+      margin-left: 12%;
+      }
+   #span1section4-modelo{
+      margin-left: -107%;
+      }
+   #span2section4-modelo{
+      margin-left: -107%;
+      }
+   }
+/* 1261 - Modelos - Título: modelos y diseños -------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px)  {
+   .intro-modelo .intro-img {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      left: -50px;
+      top: 50px;
+      }
+   .intro-modelo .intro-text {
+      width: 155%;
+      height: 270px;
+      margin-top: -100px;
+      background-color: white;
+      position: relative;
+      left: -470px;
+      top: 55px;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #img1-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 3%;
+      top: 10px;
+       }
+  #img1-modelo:hover{
+      transform: scale(2.0);
+      z-index: 2;
+      position: relative;
+      right: 300px;
+   }
+   #tex1-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img2-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 56%;
+      top: 90px;
+      }
+  #img2-modelo:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      left: 200px;
+   }
+   #tex2-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 4%;
+      top: 90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img3-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: -27%;
+      top: -75px;
+   }
+  #img3-modelo:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      left: 200px;
+   }
+   #tex3-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: -80px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+   }
+   #img4-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: -4%;
+      top: -45px;
+      }
+  #img4-modelo:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      left: -400px;
+      }
+   #tex4-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -45px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #span0section1-modelo{
+      margin-left: 10%;
+      }
+   #span1section1-modelo{
+      margin-left: -105%;
+      }
+   #span2section1-modelo{
+      margin-left: -105%;
+      }
+   #span0section2-modelo{
+      margin-left: 7%;
+      }
+   #span1section2-modelo{
+      margin-left: -105%;
+      }
+   #span2section2-modelo{
+      margin-left: -105%;
+      }
+   #span0section3-modelo{
+      margin-left: -81%;
+      }
+   #span1section3-modelo{
+      margin-left: -192%;
+      }
+   #span2section3-modelo{
+      margin-left: -192%;
+      }
+   #span0section4-modelo{
+      margin-left: -166%;
+      }
+   #span1section4-modelo{
+      margin-left: -278%;
+      }
+   #span2section4-modelo{
+      margin-left: -278%;
+      }
+   }
+
+/* 1441 - Modelos - Título: modelos y diseños -------------------------*/
+@media screen and (min-width: 1441px) {
+   .intro-modelo .intro-img {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      left: -50px;
+      top: 50px;
+      }
+   .intro-modelo .intro-text {
+      width: 155%;
+      height: 270px;
+      margin-top: -100px;
+      background-color: white;
+      position: relative;
+      left: -470px;
+      top: 55px;
+      opacity: .5;
+      border: solid 2px black;
+      }
+   #img1-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 3%;
+      top: 10px;
+       }
+  #img1-modelo:hover{
+      transform: scale(2.0);
+      z-index: 2;
+      position: relative;
+      right: 300px;
+   }
+   #tex1-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: 10px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img2-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: 56%;
+      top: 90px;
+      }
+  #img2-modelo:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      left: 200px;
+   }
+   #tex2-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 4%;
+      top: 90px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #img3-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: -27%;
+      top: -75px;
+   }
+  #img3-modelo:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      left: 200px;
+   }
+   #tex3-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 47%;
+      top: -80px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+   }
+   #img4-modelo{
+      width: 30%;
+      height: 400px;
+      position: relative;
+      left: -4%;
+      top: -45px;
+      }
+  #img4-modelo:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      left: -400px;
+      }
+   #tex4-modelo{
+      width: 40%;
+      height: 400px;
+      margin-top: -100px;
+      position: relative;
+      left: 35px;
+      top: -45px;
+      background-color: white;
+      opacity: .5;
+      border: solid 2px black;
+      border-radius: 10%;
+      }
+   #span0section1-modelo{
+      margin-left: -6%;
+      }
+   #span1section1-modelo{
+      margin-left: -118%;
+      }
+   #span2section1-modelo{
+      margin-left: -118%;
+      }
+   #span0section2-modelo{
+      margin-left: -6%;
+      }
+   #span1section2-modelo{
+      margin-left: -118%;
+      }
+   #span2section2-modelo{
+      margin-left: -118%;
+      }
+   #span0section3-modelo{
+      margin-left: -105%;
+      }
+   #span1section3-modelo{
+      margin-left: -219%;
+      }
+   #span2section3-modelo{
+      margin-left: -219%;
+      }
+   #span0section4-modelo{
+      margin-left: -204%;
+      }
+   #span1section4-modelo{
+      margin-left: -320%;
+      }
+   #span2section4-modelo{
+      margin-left: -320%;
+      }
+   }
+/*----------------------------------------------------------------------*/
+/* 760 - Lista de productos carro(título: Carro de compras)-----------------------------------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+   #loginaccedertienda {
+      margin-left: -240%;
+      margin-top: -2520px;
+      }
+   #notienescuentatienda {
+      margin-left: -240%;
+      margin-top: -180px;
+      }
+   .col-md-3{
+      width: 930px;
+      height: 490px;
+      position: relative;
+      top: 0px;
+      }
+   .card{
+      width: 650px;
+      height: 375px;
+      position: relative;
+      top: -50px;
+      border: double #F79C50 15px;
+      border-radius: 0% 30% 50% 0%;
+      }
+   div#carro{
+      width: 930px;
+      position: relative;
+      top: 25px;
+      left: 25px;
+      background-color: #27A2F9;
+      }
+   #tablacarro{
+      border: solid white 2px;
+      border-collapse: collapse;
+      position: relative;
+      top: 2px;
+      left: 3px;
+      z-index: 4;
+      }
+   div#lista_productos{
+     width: 930px;
+     position: relative;
+     left: 30px;
+     }
+   #foto{
+      witdth: 350px;
+      height: 350px;
+      }
+   #foto:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      }
+   .card-body-art{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   #new-item-1{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 595px;
+      top: -5323px;
+      }
+   #new-item-2{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 595px;
+      top: -5333px;
+      }
+   #new-item-3{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 595px;
+      top: -5343px;
+      }
+   #fototarjeta{
+      witdth: 250px;
+      height: 250px;
+      clip-path: ellipse(50% 50%);
+      position: relative;
+      top: 40px;
+      }
+   #art-number{
+      font-size: 20px;
+      color: white;
+      font-weight: bold;
+      position: relative;
+      top: 70px;
+      left: -65px;
+      }
+   #art-text{
+      font-size: 20px;
+      position: relative;
+      top: 115px;
+      }
+   #art-euro{
+      font-size: 20px;
+      position: relative;
+      top: 110px;
+      position: relative;
+      top: 110px;
+      }
+   #fotoproducto{
+      witdth: 300px;
+      height: 300px;
+      }
+   #fotoproducto:hover{
+      transform: scale(2.0);
+      z-index: 1;
+      position: relative;
+      }
+   .card-producto-1{
+      width: 33%;
+      height: 490.39px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      top: 10px;
+      }
+   .card-producto-2{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 313px;
+      top: -530px;
+      }
+   .card-producto-3{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 625px;
+      top: -1067px;
+      }
+   .card-producto-4{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      top: -1090px;
+      }
+   .card-producto-5{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 315px;
+      top: -1628px;
+      }
+   .card-producto-6{
+      width:33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 625px;
+      top: -2167px;
+      }
+   .card-producto-7{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      top: -2185px;
+      }
+   .card-producto-8{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+       position: relative;
+      left: 315px;
+      top: -2725px;
+      }
+   .card-producto-9{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 625px;
+      top: -3263px;
+      }
+   .card-producto-10{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      top: -3278px;
+      }
+   .card-producto-11{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 315px;
+      top: -3856px;
+      }
+   .card-producto-12{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 625px;
+      top: -4395px;
+      }
+   .card-producto-13{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      top: -4410px;
+      }
+    .card-producto-14{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 315px;
+      top: -4950px;
+      }
+   .card-producto-15{
+      width: 33%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 625px;
+      top: -5490px;
+      }
+   .card-body-item{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-producto{
+      text-align: center;
+      padding: 10px;"
+      width: 250px;
+      margin-left: -5%;
+      position: relative;
+      top: 3px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-footer-producto{
+      font-size: 30px;
+      font-weight: bold;
+      background-color: #3AF354;
+      text-align: center;
+      }
+   .tarjeta{
+      width: 330px;
+      height: 350px;
+      position: relative;
+      top: -40px;
+      border: double #F79C50 15px;
+      border-radius: 50% 50% 50% 50%;
+      }
+   #carro.container{
+      height:calc(100vh - 300px -100px);
+      width: 885px;
+      height:50px;
+      float:right;
+      position: relative;
+      top: 2640px;
+      left: -45px;"
+      }
+   #encabezado-tabla{
+      width: 930px;
+      height: 40px;
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #imagen, #descprenda, #precio, #cantidad, #mas, #menos {
+      font-size: 25px;
+      background-color: #0D3CF6;
+      }
+   #mas, {
+      font-size: 30px;
+      background-color: #0D3CF6;
+      }
+   #menos {
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #cantidad{
+      width: 160px;
+      }
+   #rowcompras, td{
+      background-color: #10D710;
+      border: solid white 2px;
+      font-size: 22px;
+      }
+   a {
+      text-decoration: none;
+      }
+   #rowpreciototal, td{
+      height: 50px;
+      background-color: #27A2F9;
+      }
+   #hacerpedido, #vaciarcarro{
+      height: 50px;
+      }
+   #btn_hacer-pedido, #vaciar-carro, #btn_cont-compra{
+      width: 885px;
+      height: 40px;
+      font-size: 30px;
+      font-weight: bold;
+      border: solid white 2px;
+      background-color: #F6CD0D;
+      }
+   #btn_hacer-pedido{
+      background-color: #F65C0D;
+      color: black;
+      }
+   #vaciar-carro{
+      background-color: #0EF60D;
+      color: black;
+      }
+   #btn_cont-compra{
+      background-color: #CAE5F9;
+      color: #2196f3;
+      }
+   .btn-success{
+      color: #f6fd5c ;
+      }
+   }
+
+/* 1011 - Lista de productos carro(título: Carro de compras)---------------------------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   #loginaccedertienda {
+      margin-left: -180%;
+      margin-top: -2710px;
+      }
+   #notienescuentatienda {
+      margin-left: -180%;
+      margin-top: 10px;
+      }
+   div#carro{
+      width: 930px;
+      position: relative;
+      top: 25px;
+      left: 40px;
+      background-color: #27A2F9;
+      }
+   div#lista_productos{
+     width: 930px;
+     position: relative;
+     left: 40px;
+     }
+   #art-number{
+      font-size: 20px;
+      color: white;
+      font-weight: bold;
+      position: relative;
+      top: 110px;
+      left: -60px;
+      }
+   #art-text{
+      font-size: 20px;
+      position: relative;
+      top: 125px;
+      }
+   #art-euro{
+      font-size: 20px;
+      position: relative;
+      top: 110px;
+      position: relative;
+      top: 110px;
+      }
+   .col-md-3{
+      width: 650px;
+      height: 485px;
+      position: relative
+      left: 50%;
+      top: 0px;
+      }
+   .card-producto-1{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 0%;
+      }
+   .card-producto-2{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -170px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 52%;
+      top: -395px;
+      }
+   .card-producto-3{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -165px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 103%;
+      top: -795px;
+      }
+   .card-producto-4{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 0%;
+      top: -780px;
+      }
+   .card-producto-5{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 52%;
+      top: -1317px;
+      }
+   .card-producto-6{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 103%;
+      top: -1850px;
+      }
+   .card-producto-7{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 0%;;
+      top: -1832px;
+      }
+   .card-producto-8{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+       position: relative;
+      left: 52%;
+      top: -2367px;
+      }
+   .card-producto-9{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 103%;
+      top: -2903px;
+      }
+   .card-producto-10{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 0%;;
+      top: -2880px;
+      }
+   .card-producto-11{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 52%;
+      top: -3450px;
+      }
+   .card-producto-12{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 103%;
+      top: -3985px;
+      }
+   .card-producto-13{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 0%;;
+      top: -3960px;
+      }
+   .card-producto-14{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 52%;;
+      top: -4495px;
+      }
+   .card-producto-15{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 103%;
+      top: -5033px;
+      }
+   #tablacarro{
+      border: solid white 2px;
+      border-collapse: collapse;
+      position: relative;
+      top: 0px;
+      left: 0px;
+      z-index: 4;
+      }
+   #foto{
+      witdth: 350px;
+      height: 350px;
+      }
+   #fototarjeta{
+      witdth: 250px;
+      height: 250px;
+      clip-path: ellipse(50% 50%);
+      position: relative;
+      top: 90px;
+      }
+   #fotoproducto{
+      witdth: 250px;
+      height: 250px;
+      }
+   #fotoproducto:hover{
+      transform: scale(1.5);
+      z-index: 1;
+      position: relative;
+      }
+   .card-producto{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      }
+   .card-body-art{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-item{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-producto{
+      text-align: center;
+      padding: 10px;"
+      width: 250px;
+      margin-left: -5%;
+      position: relative;
+      top: 3px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-footer-producto{
+      font-size: 30px;
+      font-weight: bold;
+      background-color: #3AF354;
+      text-align: center;
+      }
+   #new-item-1{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -7055px;
+      }
+   #new-item-2{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6935px;
+      }
+    #new-item-3{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6815px;
+      }
+   .tarjeta{
+      width: 450px;
+      height: 450px;
+      position: relative;
+      top: -45px;
+      left: -50px;
+      border: double #F79C50 15px;
+      border-radius: 50% 50% 50% 50%;
+      }
+   #carro.container{
+      height:calc(100vh - 300px -100px);
+      width: 885px;
+      height:50px;
+      float:right;
+      position: relative;
+      top: 2750px;
+      left: -170px;"
+      }
+   #encabezado-tabla{
+      width: 885px;
+      height: 40px;
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #imagen, #descprenda, #precio, #cantidad, #mas, #menos {
+      font-size: 25px;
+      background-color: #0D3CF6;
+      }
+   #mas, {
+      font-size: 30px;
+      background-color: #0D3CF6;
+      }
+   #menos {
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #cantidad{
+      width: 160px;
+      }
+   #rowcompras, td{
+      background-color: #10D710;
+      border: solid white 2px;
+      }
+   a {
+      text-decoration: none;
+      }
+   #rowpreciototal, td{
+      height: 50px;
+      background-color: #27A2F9;
+      }
+   #hacerpedido, #vaciarcarro{
+      height: 50px;
+      }
+   #btn_hacer-pedido, #vaciar-carro, #btn_cont-compra{
+      width: 885px;
+      height: 40px;
+      font-size: 30px;
+      font-weight: bold;
+      border: solid white 2px;
+      background-color: #F6CD0D;
+      }
+   #btn_hacer-pedido{
+      background-color: #F65C0D;
+      }
+   #vaciar-carro{
+      background-color: #0EF60D;
+      }
+   #btn_cont-compra{
+      background-color: #CAE5F9;
+      }
+   }
+
+   /* 1261 - Lista de productos carro(título: Carro de Compras)---------------------------------------------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px){
+   #loginaccedertienda {
+      margin-left: -180%;
+      margin-top: -2710px;
+      }
+   #notienescuentatienda {
+      margin-left: -180%;
+      margin-top: 10px;
+      }
+   div#carro{
+      width: 930px;
+      position: relative;
+      top: 25px;
+      left: 170px;
+      background-color: #27A2F9;
+      }
+   div#lista_productos{
+     width: 930px;
+     position: relative;
+     left: 140px;
+     }
+   #art-number{
+      font-size: 20px;
+      color: white;
+      font-weight: bold;
+      position: relative;
+      top: 110px;
+      left: -60px;
+      }
+   #art-text{
+      font-size: 20px;
+      position: relative;
+      top: 125px;
+      }
+   #art-euro{
+      font-size: 20px;
+      position: relative;
+      top: 110px;
+      }
+   .col-md-3{
+      width: 650px;
+      height: 485px;
+      position: relative
+      left: 50%;
+      top: 0px;
+      }
+      .card-producto-1{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;
+      }
+   .card-producto-2{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -170px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;
+      top: -395px;
+      }
+   .card-producto-3{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -165px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -795px;
+      }
+   .card-producto-4{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;
+      top: -780px;
+      }
+   .card-producto-5{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;
+      top: -1317px;
+      }
+   .card-producto-6{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -1850px;
+      }
+   .card-producto-7{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;;
+      top: -1832px;
+      }
+   .card-producto-8{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+       position: relative;
+      left: 68%;
+      top: -2367px;
+      }
+   .card-producto-9{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -2903px;
+      }
+   .card-producto-10{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;;
+      top: -2880px;
+      }
+   .card-producto-11{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;
+      top: -3450px;
+      }
+   .card-producto-12{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -3985px;
+      }
+   .card-producto-13{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;;
+      top: -3960px;
+      }
+    .card-producto-14{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;;
+      top: -4495px;
+      }
+   .card-producto-15{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -5033px;
+      }
+   #tablacarro{
+      border: solid white 2px;
+      border-collapse: collapse;
+      position: relative;
+      top: 3px;
+      left: 3px;
+      z-index: 4;
+      }
+   #foto{
+      witdth: 350px;
+      height: 350px;
+      }
+   #fototarjeta{
+      witdth: 250px;
+      height: 250px;
+      clip-path: ellipse(50% 50%);
+      position: relative;
+      top: 90px;
+      }
+   #fotoproducto{
+      witdth: 250px;
+      height: 250px;
+      }
+   #fotoproducto:hover{
+      transform: scale(1.5);
+      z-index: 1;
+      position: relative;
+      }
+   .card-producto{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      }
+   .card-body-art{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-item{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-producto{
+      text-align: center;
+      padding: 10px;"
+      width: 250px;
+      margin-left: -5%;
+      position: relative;
+      top: 3px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-footer-producto{
+      font-size: 30px;
+      font-weight: bold;
+      background-color: #3AF354;
+      text-align: center;
+      }
+   #new-item-1{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -7055px;
+      }
+   #new-item-2{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6935px;
+      }
+   #new-item-3{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6815px;
+      }
+   .tarjeta{
+      width: 450px;
+      height: 450px;
+      position: relative;
+      top: -45px;
+      left: -50px;
+      border: double #F79C50 15px;
+      border-radius: 50% 50% 50% 50%;
+      }
+   #carro.container{
+      height:calc(100vh - 300px -100px);
+      width: 885px;
+      height:50px;
+      float:right;
+      position: relative;
+      top: 2750px;
+      left: -170px;"
+      }
+   #encabezado-tabla{
+      width: 885px;
+      height: 40px;
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #imagen, #descprenda, #precio, #cantidad, #mas, #menos {
+      font-size: 25px;
+      background-color: #0D3CF6;
+      }
+   #mas, {
+      font-size: 30px;
+      background-color: #0D3CF6;
+      }
+   #menos {
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #cantidad{
+      width: 160px;
+      }
+   #rowcompras, td{
+      background-color: #10D710;
+      border: solid white 2px;
+      }
+   a {
+      text-decoration: none;
+      }
+   #rowpreciototal, td{
+      height: 50px;
+      background-color: #27A2F9;
+      }
+   #hacerpedido, #vaciarcarro{
+      height: 50px;
+      }
+   #btn_hacer-pedido, #vaciar-carro, #btn_cont-compra{
+      width: 885px;
+      height: 40px;
+      font-size: 30px;
+      font-weight: bold;
+      border: solid white 2px;
+      background-color: #F6CD0D;
+      }
+   #btn_hacer-pedido{
+      background-color: #F65C0D;
+      }
+   #vaciar-carro{
+      background-color: #0EF60D;
+      }
+   #btn_cont-compra{
+      background-color: #CAE5F9;
+      }
+   }
+
+    /* 1441 - Lista de productos carro(título: Carro de Compras)---------------------------------------------------------------*/
+@media screen and (min-width: 1441px){
+   #loginaccedertienda {
+      margin-left: -180%;
+      margin-top: -2710px;
+      }
+   #notienescuentatienda {
+      margin-left: -180%;
+      margin-top: 10px;
+      }
+   #art-number{
+      font-size: 20px;
+      color: white;
+      font-weight: bold;
+      position: relative;
+      top: 110px;
+      left: -60px;
+      }
+   #art-text{
+      font-size: 20px;
+      position: relative;
+      top: 125px;
+      }
+   #art-euro{
+      font-size: 20px;
+      position: relative;
+      top: 110px;
+      position: relative;
+      top: 110px;
+      }
+   .col-md-3{
+      width: 650px;
+      height: 485px;
+      position: relative
+      left: 50%;
+      top: 0px;
+      }
+      .card-producto-1{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;
+      }
+   .card-producto-2{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -170px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;
+      top: -395px;
+      }
+   .card-producto-3{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -165px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -795px;
+      }
+   .card-producto-4{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;
+      top: -780px;
+      }
+   .card-producto-5{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;
+      top: -1317px;
+      }
+   .card-producto-6{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -1850px;
+      }
+   .card-producto-7{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;;
+      top: -1832px;
+      }
+   .card-producto-8{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+       position: relative;
+      left: 68%;
+      top: -2367px;
+      }
+   .card-producto-9{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -2903px;
+      }
+   .card-producto-10{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;;
+      top: -2880px;
+      }
+   .card-producto-11{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;
+      top: -3450px;
+      }
+   .card-producto-12{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -3985px;
+      }
+   .card-producto-13{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 10%;;
+      top: -3960px;
+      }
+    .card-producto-14{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 68%;;
+      top: -4495px;
+      }
+   .card-producto-15{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      position: relative;
+      left: 125%;
+      top: -5033px;
+      }
+   #tablacarro{
+      border: solid white 2px;
+      border-collapse: collapse;
+      position: relative;
+      top: 100px;
+      left: 50px;
+      z-index: 4;
+      }
+   #foto{
+      witdth: 350px;
+      height: 350px;
+      }
+   #fototarjeta{
+      witdth: 250px;
+      height: 250px;
+      clip-path: ellipse(50% 50%);
+      position: relative;
+      top: 90px;
+      }
+   #fotoproducto{
+      witdth: 250px;
+      height: 250px;
+      }
+   #fotoproducto:hover{
+      transform: scale(1.5);
+      z-index: 1;
+      position: relative;
+      }
+   .card-producto{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      }
+   .card-body-art{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-item{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-producto{
+      text-align: center;
+      padding: 10px;"
+      width: 250px;
+      margin-left: -5%;
+      position: relative;
+      top: 3px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-footer-producto{
+      font-size: 30px;
+      font-weight: bold;
+      background-color: #3AF354;
+      text-align: center;
+      }
+   #new-item-1{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -7055px;
+      }
+   #new-item-2{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6935px;
+      }
+   #new-item-3{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6815px;
+      }
+   .tarjeta{
+      width: 450px;
+      height: 450px;
+      position: relative;
+      top: -45px;
+      left: -50px;
+      border: double #F79C50 15px;
+      border-radius: 50% 50% 50% 50%;
+      }
+   #carro.container{
+      height:calc(100vh - 300px -100px);
+      width: 885px;
+      height:50px;
+      float:right;
+      position: relative;
+      top: 2750px;
+      left: -170px;"
+      }
+   #encabezado-tabla{
+      width: 885px;
+      height: 40px;
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #imagen, #descprenda, #precio, #cantidad, #mas, #menos {
+      font-size: 25px;
+      background-color: #0D3CF6;
+      }
+   #mas, {
+      font-size: 30px;
+      background-color: #0D3CF6;
+      }
+   #menos {
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #cantidad{
+      width: 160px;
+      }
+   #rowcompras, td{
+      background-color: #10D710;
+      border: solid white 2px;
+      }
+   a {
+      text-decoration: none;
+      }
+   #rowpreciototal, td{
+      height: 50px;
+      background-color: #27A2F9;
+      }
+   #hacerpedido, #vaciarcarro{
+      height: 50px;
+      }
+   #btn_hacer-pedido, #vaciar-carro, #btn_cont-compra{
+      width: 885px;
+      height: 40px;
+      font-size: 30px;
+      font-weight: bold;
+      border: solid white 2px;
+      background-color: #F6CD0D;
+      }
+   #btn_hacer-pedido{
+      background-color: #F65C0D;
+      }
+   #vaciar-carro{
+      background-color: #0EF60D;
+      }
+   #btn_cont-compra{
+      background-color: #CAE5F9;
+      }
+   }
+/*----------------------------------------------------------------------------------------------*/
+
+/* - 1011 -lista productos tienda: Título : Tienda---------------------------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   #art-number{
+      font-size: 20px;
+      color: white;
+      font-weight: bold;
+      position: relative;
+      top: 110px;
+      left: -60px;
+      }
+   #art-text{
+      font-size: 20px;
+      position: relative;
+      top: 125px;
+      }
+   #art-euro{
+      font-size: 20px;
+      position: relative;
+      top: 110px;
+      position: relative;
+      top: 110px;
+      }
+   .col-md-3{
+      width: 650px;
+      height: 485px;
+      position: relative
+      left: 150%;
+      top: 0px;
+      }
+   .card{
+      width: 650px;
+      height: 375px;
+      position: relative;
+      top: -50px;
+      border: double #F79C50 15px;
+      border-radius: 0% 30% 50% 0%;
+      }
+   #foto{
+      witdth: 350px;
+      height: 350px;
+      }
+   #fototarjeta{
+      witdth: 250px;
+      height: 250px;
+      clip-path: ellipse(50% 50%);
+      position: relative;
+      top: 90px;
+      }
+   #fototarjeta:hover{
+      transform: scale(1.6);
+      z-index: 1;
+      position: relative;
+      }
+   #fotoproducto{
+      witdth: 250px;
+      height: 250px;
+      }
+   #foto:hover{
+      transform: scale(1.2);
+      z-index: 1;
+      position: relative;
+      }
+
+   .card-producto{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      }
+   .card-body{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-producto{
+      text-align: center;
+      padding: 10px;"
+      width: 250px;
+      margin-left: -5%;
+      position: relative;
+      top: 3px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-footer-producto{
+      font-size: 30px;
+      font-weight: bold;
+      background-color: #3AF354;
+      text-align: center;
+      }
+   #new-item-1{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -7055px;
+      }
+   #new-item-2{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6935px;
+      }
+   #new-item-3{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6815px;
+      }
+   .tarjeta{
+      width: 450px;
+      height: 450px;
+      position: relative;
+      top: -40px;
+      border: double #F79C50 15px;
+      border-radius: 50% 50% 50% 50%;
+      }
+   #encabezado-tabla{
+      width: 885px;
+      height: 40px;
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #imagen, #descprenda, #precio, #cantidad, #mas, #menos {
+      font-size: 25px;
+      background-color: #0D3CF6;
+      }
+   #mas, {
+      font-size: 30px;
+      background-color: #0D3CF6;
+      }
+   #menos {
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #cantidad{
+      width: 160px;
+      }
+   #rowcompras, td{
+      background-color: #10D710;
+      border: solid white 2px;
+      }
+   a {
+      text-decoration: none;
+      }
+   #rowpreciototal, td{
+      height: 50px;
+      background-color: #27A2F9;
+      }
+   #hacerpedido, #vaciarcarro{
+      height: 50px;
+      }
+   #btn_hacer-pedido, #vaciar-carro, #btn_cont-compra{
+      width: 885px;
+      height: 40px;
+      font-size: 30px;
+      font-weight: bold;
+      border: solid white 2px;
+      background-color: #F6CD0D;
+      }
+   #btn_hacer-pedido{
+      background-color: #F65C0D;
+      }
+   #vaciar-carro{
+      background-color: #0EF60D;
+      }
+   #btn_cont-compra{
+      background-color: #CAE5F9;
+      }
+   }
+/*------------------------------------------------------------------------------*/
+/* - 1260 -lista productos tienda: Título : Tienda---------------------------------------------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px) {
+   #art-number{
+      font-size: 20px;
+      color: white;
+      font-weight: bold;
+      position: relative;
+      top: 110px;
+      left: -60px;
+      }
+   #art-text{
+      font-size: 20px;
+      position: relative;
+      top: 125px;
+      }
+   #art-euro{
+      font-size: 20px;
+      position: relative;
+      top: 110px;
+      position: relative;
+      top: 110px;
+      }
+   .col-md-3{
+      width: 650px;
+      height: 485px;
+      position: relative
+      left: 150%;
+      top: 0px;
+      }
+   .card{
+      width: 650px;
+      height: 375px;
+      position: relative;
+      top: -50px;
+      border: double #F79C50 15px;
+      border-radius: 0% 30% 50% 0%;
+      }
+   #foto{
+      witdth: 350px;
+      height: 350px;
+      }
+   #fototarjeta{
+      witdth: 250px;
+      height: 250px;
+      clip-path: ellipse(50% 50%);
+      position: relative;
+      top: 90px;
+      }
+   #fototarjeta:hover{
+      transform: scale(1.6);
+      z-index: 1;
+      position: relative;
+      }
+   #fotoproducto{
+      witdth: 250px;
+      height: 250px;
+      }
+   #foto:hover{
+      transform: scale(1.2);
+      z-index: 1;
+      position: relative;
+      }
+
+   .card-producto{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      }
+   .card-body{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-producto{
+      text-align: center;
+      padding: 10px;"
+      width: 250px;
+      margin-left: -5%;
+      position: relative;
+      top: 3px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-footer-producto{
+      font-size: 30px;
+      font-weight: bold;
+      background-color: #3AF354;
+      text-align: center;
+      }
+   #new-item-1{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -7055px;
+      }
+   #new-item-2{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6935px;
+      }
+   #new-item-3{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 620px;
+      top: -6815px;
+      }
+   .tarjeta{
+      width: 450px;
+      height: 450px;
+      position: relative;
+      top: -40px;
+      border: double #F79C50 15px;
+      border-radius: 50% 50% 50% 50%;
+      }
+   #encabezado-tabla{
+      width: 885px;
+      height: 40px;
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #imagen, #descprenda, #precio, #cantidad, #mas, #menos {
+      font-size: 25px;
+      background-color: #0D3CF6;
+      }
+   #mas, {
+      font-size: 30px;
+      background-color: #0D3CF6;
+      }
+   #menos {
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #cantidad{
+      width: 160px;
+      }
+   #rowcompras, td{
+      background-color: #10D710;
+      border: solid white 2px;
+      }
+   a {
+      text-decoration: none;
+      }
+   #rowpreciototal, td{
+      height: 50px;
+      background-color: #27A2F9;
+      }
+   #hacerpedido, #vaciarcarro{
+      height: 50px;
+      }
+   #btn_hacer-pedido, #vaciar-carro, #btn_cont-compra{
+      width: 885px;
+      height: 40px;
+      font-size: 30px;
+      font-weight: bold;
+      border: solid white 2px;
+      background-color: #F6CD0D;
+      }
+   #btn_hacer-pedido{
+      background-color: #F65C0D;
+      }
+   #vaciar-carro{
+      background-color: #0EF60D;
+      }
+   #btn_cont-compra{
+      background-color: #CAE5F9;
+      }
+   }
+
+/* - 1261 -lista productos carro---------------------------------------------------------------*/
+@media screen and (min-width: 1261px) and (max-width: 1440px) {
+   #art-number{
+      font-size: 20px;
+      color: white;
+      font-weight: bold;
+      position: relative;
+      top: 110px;
+      left: -60px;
+      }
+   #art-text{
+      font-size: 20px;
+      position: relative;
+      top: 125px;
+      }
+   #art-euro{
+      font-size: 20px;
+      position: relative;
+      top: 110px;
+      position: relative;
+      top: 110px;
+      }
+   .col-md-3{
+      width: 650px;
+      height: 485px;
+      position: relative
+      left: 150%;
+      top: 0px;
+      }
+   .card{
+      width: 650px;
+      height: 375px;
+      position: relative;
+      top: -50px;
+      left: 10%;
+      border: double #F79C50 15px;
+      border-radius: 0% 30% 50% 0%;
+      }
+   #foto{
+      witdth: 350px;
+      height: 350px;
+      }
+   #fototarjeta{
+      witdth: 250px;
+      height: 250px;
+      clip-path: ellipse(50% 50%);
+      position: relative;
+      top: 90px;
+      }
+   #fototarjeta:hover{
+      transform: scale(1.6);
+      z-index: 1;
+      position: relative;
+      }
+   #fotoproducto{
+      witdth: 250px;
+      height: 250px;
+      }
+   #foto:hover{
+      transform: scale(1.2);
+      z-index: 1;
+      position: relative;
+      }
+
+   .card-producto{
+      width: 40%;
+      height: 490.39px;
+      margin-top: -30px;
+      border: solid white 5px;
+      border-radius: 3%;
+      }
+   .card-body{
+      margin-left: 60%;
+      position: relative;
+      top: -310px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-body-producto{
+      text-align: center;
+      padding: 10px;"
+      width: 250px;
+      margin-left: -5%;
+      position: relative;
+      top: 3px;
+      color: white;
+      font-size: 30px;
+      }
+   .card-footer-producto{
+      font-size: 30px;
+      font-weight: bold;
+      background-color: #3AF354;
+      text-align: center;
+      }
+   #new-item-1{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 655px;
+      top: -7055px;
+      }
+   #new-item-2{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 655px;
+      top: -6935px;
+      }
+   #new-item-3{
+      width: 350px;
+      height: 350px;
+      position: relative;
+      left: 655px;
+      top: -6815px;
+      }
+   .tarjeta{
+      width: 450px;
+      height: 450px;
+      position: relative;
+      top: -40px;
+      border: double #F79C50 15px;
+      border-radius: 50% 50% 50% 50%;
+      }
+   #encabezado-tabla{
+      width: 930px;
+      height: 40px;
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #imagen, #descprenda, #precio, #cantidad, #mas, #menos {
+      font-size: 25px;
+      background-color: #0D3CF6;
+      }
+   #mas, {
+      font-size: 30px;
+      background-color: #0D3CF6;
+      }
+   #menos {
+      font-size: 35px;
+      background-color: #0D3CF6;
+      }
+   #cantidad{
+      width: 160px;
+      }
+   #rowcompras, td{
+      background-color: #10D710;
+      border: solid white 2px;
+      }
+   a {
+      text-decoration: none;
+      }
+   #rowpreciototal, td{
+      height: 50px;
+      background-color: #27A2F9;
+      }
+   #hacerpedido, #vaciarcarro{
+      height: 50px;
+      }
+   #btn_hacer-pedido, #vaciar-carro, #btn_cont-compra{
+      width: 885px;
+      height: 40px;
+      font-size: 30px;
+      font-weight: bold;
+      border: solid white 2px;
+      background-color: #F6CD0D;
+      }
+   #btn_hacer-pedido{
+      background-color: #F65C0D;
+      }
+   #vaciar-carro{
+      background-color: #0EF60D;
+      }
+   #btn_cont-compra{
+      background-color: #CAE5F9;
+      }
+
+
+/* 760 - Carro pedido de compras-----------------------------------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+
+   #tablacarropedido{
+      width: 100%;
+      height: 10%;
+      border-collapse: collapse;
+      position: relative;
+      left:-0.15%;
+      top: -75px;
+      }
+   #carropedido{
+      font-size: 26px;
+      color: white;
+      position: relative;
+      left: 10%;
+      border: solid white 2px;
+      border-collapse: collapse;
+      }
+   .lineborder{
+      border: solid white 2px;
+      height: 40px;
+      }
+   #cabezatabla{
+      height: 40px;
+      border-collapse: collapse;
+      border: solid white 2px;
+      }
+   .linea{
+      border: solid white 2px;
+      }
+   #tbodypedido{
+      position: relative;
+      left: 10%;
+      }
+   #lineafinalizar{
+      position: relative;
+      left: 10%;
+      top: 0px;
+      border: solid white 2px;
+      }
+   #botonfinalizar{
+      border: solid white 2px;
+      }
+   #comprar{
+      background-color: yellow;
+      color: black;
+      font-size: 22px;
+      font-weight: bold;
+      padding: 5px;
+      border: solid black 2px;
+      }
+   #footer{
+      position: relative;
+      bottom: -400px;
+      }
+   #footercontainerpedido{
+      width: 100%;
+      height:100%;
+      position: sticky;
+      bottom: 400px;
+      }
+}
+
+/* 1011 - Carro pedido de compras-Título: Pedido----------------------------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   #tablacarropedido{
+      width: 100%;
+      border-collapse: collapse;
+      position: relative;
+      left: -18%;
+      top: -70px;
+      }
+   #carropedido{
+      font-size: 26px;
+      color: white;
+      position: relative;
+      left: 40%;
+
+      border: solid white 2px;
+      border-collapse: collapse;
+      }
+   .lineborder{
+      border: solid white 2px;
+      height: 50px;
+      }
+   #cabezatabla{
+      height: 50px;
+      border-collapse: collapse;
+      border: solid white 2px;
+      }
+   .linea{
+      border: solid white 2px;
+      }
+   #tbodypedido{
+      position: relative;
+      left: 40%;
+      }
+   #lineafinalizar{
+      position: relative;
+      top: 0px;
+      left: 40%;
+      border: solid white 2px;
+      }
+   #botonfinalizar{
+      border: solid white 2px;
+      }
+   #comprar{
+      background-color: yellow;
+      font-size: 22px;
+      font-weight: bold;
+      padding: 5px;
+      border: solid black 2px;
+      }
+   #footer{
+      position: relative;
+      bottom: -500px;
+         }
+   #footercontainerpedido{
+      width: 100%;
+      height:100%;
+      position: sticky;
+      bottom: 200px;
+      }
+   }
+
+/* 1261 - Carro pedido de compras-Título: Pedido-----------------------------------------------------------------*/
+@media screen and (min-width: 1261px){
+   #tablacarropedido{
+      width: 100%;
+      border-collapse: collapse;
+      position: relative;
+      left: -4%;
+      top: -2750px;
+      }
+   #carropedido{
+      font-size: 26px;
+      color: white;
+      position: relative;
+      left: 5%;
+
+      border: solid white 2px;
+      border-collapse: collapse;
+      }
+   .lineborder{
+      border: solid white 2px;
+      height: 50px;
+      }
+   #cabezatabla{
+      height: 50px;
+      border-collapse: collapse;
+      border: solid white 2px;
+      }
+   .linea{
+      border: solid white 2px;
+      }
+   #tbodypedido{
+      position: relative;
+      left: 5%;
+      }
+   #lineafinalizar{
+      position: relative;
+      top: 40px;
+      left: 5%;
+      border: solid white 2px;
+      }
+   #botonfinalizar{
+      border: solid white 2px;
+      }
+   #comprar{
+      background-color: yellow;
+      font-size: 22px;
+      font-weight: bold;
+      padding: 5px;
+      border: solid black 2px;
+      }
+   #footer{
+      position: relative;
+      bottom: -500px;
+         }
+   #footercontainerpedido{
+      width: 100%;
+      height:100%;
+      position: sticky;
+      bottom: 200px;
+      }
+   }
+/*-----------------------------------------------------------------*/
+/* 760 - Blog-----------------------------------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+   #blogspan0section1{
+      position: relative;
+      left: 7%;
+      }
+   #blogspan1section1{
+      position: relative;
+      left: -105%;
+      }
+   #blogspan2section1{
+      position: relative;
+      left: -105%;
+      }
+   #blogspan3section1{
+      position: relative;
+      left: -2%;
+      font-size: 12px;
+      color: black;
+      }
+   }
+/* 1011 - Blog-----------------------------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   #blogspan0section1{
+      position: relative;
+      left: -5%;
+      }
+   #blogspan1section1{
+      position: relative;
+      left: -119%;
+      }
+   #blogspan2section1{
+      position: relative;
+      left: -119%;
+      }
+   #blogspan3section1{
+      position: relative;
+      left: -100%;
+      font-size: 12px;
+      color: black;
+      }
+   }
+/* 1261 - Blog-----------------------------------------------------------------*/
+@media screen and (min-width: 1261px) {
+   #blogspan0section1{
+      position: relative;
+      left: 6%;
+      }
+   #blogspan1section1{
+      position: relative;
+      left: -106%;
+      }
+   #blogspan2section1{
+      position: relative;
+      left: -106%;
+      }
+   #blogspan3section1{
+      position: relative;
+      left: -75%;
+      font-size: 12px;
+      color: black;
+      }
+   }
+/*------------------------------------------------------------------*/
+.btn-xl {
+   font-weight: 700;
+   font-size: 0.8rem;
+   padding-top: 1.5rem;
+   padding-bottom: 1.5rem;
+   padding-left: 2rem;
+   padding-right: 2rem;
+   }
+
+.intro {
+   height: 100%;
+   position: relative;
+   }
+
+.intro .intro-img {
+   margin-left: 5px;
+   }
+
+.intro .intro-text {
+   right: 800px;
+   width: 550px;
+   height: 460px
+   margin-top: 300px;
+   background-color: white;
+   position: absolute;
+   left: -200px;
+   top: 90px;
+   opacity: 0.2;
+   }
+
+.intro .intro-text h2 p{
+   color: black;
+   }
+
+.intro .intro-text .intro-button {
+   width: 100%;
+   left: 0;
+   position: absolute;
+   bottom: -2rem;
+   }
+/*--------------------------------------------------------------------*/
+
+
+.intro-modelo {
+   position: relative;
+   }
+
+.intro-modelo .intro-text {
+   right: 800px;
+   width: 500px;
+   height: 50px
+   margin-top: 300px;
+   background-color: rgb(191, 239, 250, 0.6);
+   position: absolute;
+   left: 800px;
+   top: 3px;
+   }
+
+.intro-modelo intro-text h2 span{
+   color: black;
+   }
+
+
+/*--------------------------------------------------------*/
+
+.cta {
+   padding-top: 5rem;
+   padding-bottom: 5rem;
+   background-color: rgb(242, 245, 240);
+   }
+
+.cta .cta-inner {
+   position: relative;
+   padding: 5rem;
+   margin: 5rem;
+   background-color: rgb(250, 198, 191, 0.2);
+   }
+
+.cta .cta-inner h2{
+   color: white;
+   }
+
+.cta .cta-inner p{
+   color: white;
+   }
+
+.cta .cta-inner::before {
+   border-radius: 0.5rem;
+   content: '';
+   position: absolute;
+   top: -0.5rem;
+   bottom: -0.5rem;
+   left: -0.5rem;
+   right: -0.5rem;
+   border: 0.25rem solid rgba(51, 153, 255, 0.85);
+   }
+
+.cta .cta-innerv {
+   position: relative;
+   padding: 3rem;
+   margin: 0.5rem;
+   background-color: rgba(255, 255, 255, 0.85);
+   }
+
+.about-heading .about-heading-content {
+   margin-top: -5rem;
+   position: relative;
+   z-index: 1;
+   }
+
+.product-item .product-item-img {
+   position: relative;
+   z-index: 0;
+   max-width: 60vw;
+   }
+
+.product-item .product-item-description {
+   position: relative;
+   z-index: 1;
+   margin-top: -3rem;
+   max-width: 50vw;
+   }
+
+.address strong {
+   font-size: 1.2rem;
+   }
+
+.footer {
+   margin-top: -60px;
+   background-color: rgba(24, 64, 8, 0.8);
+   }
+
+.mbt{
+   padding-top: 2rem;
+   }
+
+.mbt1{
+   padding-top: 1.25rem;
+   padding-bottom: 20px;
+   }
+/*-760 - Footer: Pie de página---------------------------------------------*/
+@media screen and (min-width: 760px) and (max-width: 1010px) {
+   .footer{
+      width: 100%;
+      height: 10%;
+      background-color: rgba( 16, 162, 86, 0.8);
+      position: fixed;
+      bottom: 0;
+      }
+   .mbt{
+      padding-top: 1rem;
+      text-align: center;
+      }
+   .mbt1{
+      text-align: center;
+      }
+}
+
+/*-1011 - Footer: Pie de página---------------------------------------------*/
+@media screen and (min-width: 1011px) and (max-width: 1260px) {
+   .footer{
+      width: 100%;
+      height: 10%;
+      background-color: rgba( 16, 162, 86, 0.8);
+      position: fixed;
+      bottom: 0;
+      margin-top: 21rem;
+      }
+   .mbt{
+      padding-top: 1rem;
+      text-align: center;
+      }
+   .mbt1{
+      text-align: center;
+      }
+   }
+
+/*-1261 - Footer: Pie de página---------------------------------------------*/
+ @media screen and (min-width: 1261px) {
+   .footer{
+      width: 100%;
+      height: 10%;
+      background-color: rgba( 16, 162, 86, 0.8);
+      position: fixed;
+      bottom: 0;
+      margin-top: 21rem;
+      }
+   .mbt{
+      padding-top: 1rem;
+      text-align: center;
+      }
+   .mbt1{
+      text-align: center;
+      }
+   }
+
+/*-1441 - Footer: Pie de página---------------------------------------------*/
+/*--------------------------------------------------------------------------*/
+
+
+.btn {
+   box-shadow: 0px 3px 0px 3px rgba(249, 231, 159, 1);
+   }
+.font-weight-light {
+   font-weight: 100 !important;
+   }
+
+.mbtm{
+   padding-top: 5rem;
+   }
+
+a.link{
+   color: rgba(white, 0.7);
+   }
+
+a.link:hover{
+   text-decoration: none;
+   color: rgba(255, 255, 255, 0.4);
+   }
+
+.section-content{
+   font-family: 'Lora' !important;
+   font-size: 16px !important;
+   font-weight: 400 !important;
+   line-height: 28px !important;
+   }
+
+ul.errorlist{
+   padding-top: .75rem;
+   font-style: italic;
+   color: red;
+   }
+
+.linksCategorias{
+   text-decoration = underline;
+   }
+
+.contenedorFormulario{
+   background-color: rgba (24, 64,8);
+   width: 50%;
+   margin: auto;
+   padding: 1px 0px;
+   }
+
+.bg-white{
+   position: relative;
+   left: 500px;
+   }
+

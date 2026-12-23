@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Revisar Carro de compras</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+     <!-- Fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link href="ProyectoWebApp/static/ProyectoWebApp/css/normalize.css" rel="stylesheet">
+    <link href="ProyectoWebApp/static/ProyectoWebApp/css/gestion final.css" rel="stylesheet">
+
+
+    <script src="IntermediaCompra.js" type="module"></script>
+
+</head>
+
+<body>
+
+    <h1 class="site-heading text-center text-white d-none d-lg-block">
+        <span class="site-heading-lower">Tejidos de lana</span>
+    </h1>
+
+   <div style="text-align: right; margin-right: 100px">
+
+        <label style="color:yellow; font-size: 30px; height:40px; " id="nombre1" type="text">clientelogueado.nombre</label><a href="#" style="color: yellow;">&nbsp;&nbsp;Te deseamos que disfrutes de la compra !!</a href="#">
+        <a href="index.html" style="color: white;" id="cerrarsesion">Cerrar sesión</a>
+        <!--<a href="Prueba login.html" id="login" style="color: red;">Login</a> &nbsp; &nbsp; <a href="Prueba Registrarse.html" id="registrarse" style="color: yellow;" >Registrate</a>-->
+    </div>
+
+ <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark py-lg-2" id="mainNav">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item   px-lg-5">
+            <a id="btninicio" class="nav-link text-uppercase text-expanded" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item  px-lg-5">
+            <a id="btnmodelo" class="nav-link text-uppercase text-expanded" href="Prueba Modelos.html">Modelos</a>
+          </li>
+          <li class="nav-item active  px-lg-5">
+            <a id="btntienda" class="nav-link text-uppercase text-expanded" href="Prueba Tienda.html">Tienda</a>
+          </li>
+          <li class="nav-item  px-lg-5">
+            <a id="btncontacto" class="nav-link text-uppercase text-expanded" href="Prueba Contacto.html">Contacto</a>
+          </li>
+          <li class="nav-item px-lg-5">
+            <a id="btnblog" class="nav-link text-uppercase text-expanded" href="Prueba Blog.html">Blog</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- Acá entra el contenido cambiante-->
+  <!-- Heading -->
+
+<div id="carro" class="container">
+
+    <table id="tablacarro"  style = "color: white; display: block;">
+
+    <thead style="width: 570px; border: solid white 2px;">
+        <tr>
+            <th id="encabezado-tabla" colspan="6" class="text-center" >Carro de compras</th>
+        </tr>
+        <tr>
+            <th id="imagen" style="border: solid white 2px;">Imagen</th>
+            <th id="descprenda" style="border: solid white 2px;">Descripción de prenda</th>
+            <th id="precio" style="border: solid white 2px;">Precio</th>
+            <th id="cantidad" style="border: solid white 2px;">Cantidad</th>
+            <th id="mas" style="border: solid white 2px; border-right: none;"></th>
+            <th id="menos" style="border: solid white 2px; border-left: none;"></th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+   <tfoot>
+         <tr>
+            <td id="continuarcomprando" colspan="6" style="text-align:center">
+                <a id="btn_cont-compra"  class="btn btn-success" href="">Continuar comprando</a>
+            </td>
+        </tr>
+         <tr>
+            <td colspan="6" style="text-align:center">
+                <a id="btn_hacer-pedido"  class="btn btn-success" href="">Hacer Pedido</a>
+            </td>
+        </tr>
+
+         <tr>
+            <td colspan="6" style="text-align:center">
+                <a id="vaciar-carro" class="btn btn-success" href="#">Vaciar carro</a>
+            </td>
+        </tr>
+    </tfoot>
+
+    </tbody>
+ </table>
+</div>
+</div>
+
+     <div id="lista_productos" class="row">
+
+        <div class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-1">
+                  <img src="Tienda/Imgs/Lana 21.jpg" id= "fotoproducto" class="card-img-top;">
+                <div class="card-body-producto">
+                   <h7 class="card-title">Enterito bebé bordo y blanco con dibujos</h7>
+                  <p class="card-text">10&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="21" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3" >
+            <section class="page-section clearfix">
+                <div class ="card-producto-2">
+                    <img src="Tienda/Imgs/Lana 20.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Vestidito color patito con mangas largas</h7>
+                    <p class="card-text">5&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="20" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3" >
+            <section class="page-section clearfix">
+                <div class ="card-producto-3">
+                    <img src="Tienda/Imgs/Lana 19.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Vestido, una pieza, cuello en V y mangas</h7>
+                    <p class="card-text">30&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="19" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3" >
+            <section class="page-section clearfix">
+                <div class ="card-producto-4">
+                    <img src="Tienda/Imgs/Lana 18.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Cuello redondo color verde esmeralda</h7>
+                    <p class="card-text">5&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="18" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3" >
+            <section class="page-section clearfix">
+                <div class ="card-producto-5">
+                    <img src="Tienda/Imgs/Lana 17.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Camperon con gran cuello y cinturón</h7>
+                    <p class="card-text">20&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="17" class="btn btn-success agregar-carro ">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3" >
+            <section class="page-section clearfix">
+                <div class ="card-producto-6">
+                    <img src="Tienda/Imgs/Lana 16.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Cuello redondo dos colores y rombos</h7>
+                    <p class="card-text">50&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="16" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-7">
+                     <img src="Tienda/Imgs/Lana 15.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Campera marinera con capucha</h7>
+                    <p class="card-text">120&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="15" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-8">
+                    <img src="Tienda/Imgs/Lana 24.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Chaleco  con diseño de trenzas</h7>
+                    <p class="card-text">110&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="13" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-9">
+                   <img src="Tienda/Imgs/Lana 11.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Cuello chomba, terminacion en pìcos</h7>
+                    <p class="card-text">100&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="11" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-10">
+                    <img src="Tienda/Imgs/Lana 2.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Cuello redondo diseño escosés en cinco colores</h7>
+                    <p class="card-text">100&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="2" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+<br><br>
+        <div class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-11">
+                    <img src="Tienda/Imgs/Lana 8.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Cuello chomba con detalle de puntos </h7>
+                    <p class="card-text">100&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="8" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+        <div class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-12">
+                    <img src="Tienda/Imgs/Lana 9.jpg" id= "fotoproducto" class="card-img-top">
+                <div class="card-body-producto">
+                    <h7 class="card-title">Chaleco hecho en lana cruda color natural</h7>
+                    <p class="card-text-producto">100&nbsp;€</p>
+                </div>
+                <div class="card-footer-producto text-center">
+                    <a href="#" data-id="9" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </section>
+        </div>
+
+        <div  class="col-md-3">
+            <section class="page-section clearfix">
+                <div class ="card-producto-13">
+                    <img src="Tienda/Imgs/Lana 28.jpg" id= "fotoproducto" class="card-img-top" style="position: relative;">
+                <div style="position: relative;" class="card-body-producto">
+                    <h7 class="card-title">Gorro tamaño ajustable con cordón</h7>
+                    <p class="card-text-producto">15&nbsp;€</p>
+                </div>
+                <div style="position: relative;" class="card-footer-producto text-center">
+                    <a href="#" data-id="9" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="col-md-3">
+        <section class="page-section clearfix">
+            <div class ="card-producto-14">
+                <img src="Tienda/Imgs/Lana 27.jpg" id= "fotoproducto" class="card-img-top" style="position: relative;">
+                <div style="position: relative;" class="card-body-producto">
+                    <h7 class="card-title">Gorro-flor hecho con aguja crochet</h7>
+                    <p class="card-text-producto">18&nbsp;€</p>
+                </div>
+                <div style="position: relative;" class="card-footer-producto text-center">
+                    <a href="#" data-id="9" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </div>
+        </section>
+     </div>
+
+    <div class="col-md-3">
+        <section class="page-section clearfix">
+            <div class ="card-producto-15">
+                <img src="Tienda/Imgs/Lana 29.jpg" id= "fotoproducto" class="card-img-top" style="position: relative;">
+                <div style="position: relative;" class="card-body-producto">
+                    <h7 class="card-title">Tapa-orejas en varios diseños y colores</h7>
+                    <p class="card-text-producto">12&nbsp;€</p>
+                </div>
+                <div style="position: relative;" class="card-footer-producto text-center">
+                    <a href="#" data-id="9" class="btn btn-success agregar-carro">Agregar al carro</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+     </div>
+</div>
+
+    <!-- Footer -->
+    <br><br><br><br><br>
+    <footer class="footer text-faded text-center py-5">
+      <div class="container">
+        <p class="m-0">
+	        <a href="#" class="link">
+	          <span class="fa-stack fa-lg">
+	            <i class="fa fa-circle fa-stack-2x"></i>
+	            <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+	          </span>
+	        </a>
+	        <a href="#" class="link">
+	          <span class="fa-stack fa-lg">
+	            <i class="fa fa-circle fa-stack-2x"></i>
+	            <i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+	          </span>
+	        </a>
+	        <a href="#" class="link">
+	          <span class="fa-stack fa-lg">
+	            <i class="fa fa-circle fa-stack-2x"></i>
+	            <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+	          </span>
+	        </a>
+	    </p>
+        <p class="m-0 mbt">
+        	<a href="Sample.html" class="link">Política de privacidad</a> ·
+        	<a href="Sample.html" class="link">Aviso legal</a> ·
+        	<a href="Sample.html" class="link">Cookies</a>
+		</p>
+        <p class="m-0 mbt1">&copy; Tejidos de lana 2023</p>
+      </div>
+	</footer>
+
+    <!-- Bootstrap -->
+    <script src='ProyectoWebApp/static/ProyectoWebApp/vendor/jquery/jquery.min.js'></script>
+    <script src='ProyectoWebApp/static/ProyectoWebApp/vendor/bootstrap/js/bootstrap.bundle.min.js'></script>
+
+</body>
+
+
+</html>
